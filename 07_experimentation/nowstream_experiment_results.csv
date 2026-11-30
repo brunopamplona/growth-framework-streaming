@@ -1,0 +1,3 @@
+experiment,segment,n_total,ctrl_metric,treat_metric,relative_effect,p_value,guardrail_pass,decision
+Exp1_LiveContentPush,At-Risk,13736,0.1894292370413512,0.14793244030285382,0.2190622598001537,4.185291767481086e-11,True,SCALE
+Exp2_ChampionsPriceIncrease,Champions,6152,0.013979193758127438,0.021781534460338103,0.007802340702210664,0.010470497106297758,True,ITERATE

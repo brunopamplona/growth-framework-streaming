@@ -1,0 +1,6 @@
+channel,annual_spend_m,last_touch_roas,iroas,annual_incremental_subs,activation_rate,d90_retention,iroas_vs_lt,verdict,label
+A_SocialVideo,9.07085072,3.14,2.73,75990,0.38,0.44,0.87,INCREASE,A: Social Video
+B_DisplayRetarg,6.055492060000001,2.86,0.61,11374,0.21,0.29,0.21,CUT,B: Display Retarg.
+C_ConnectedTV,4.55861304,2.21,3.41,48442,0.44,0.51,1.54,INCREASE,C: Connected TV
+D_SearchBrand,4.78737996,4.09,0.4,5995,0.18,0.26,0.1,CUT,D: Search Brand
+E_Influencer,3.26741322,1.93,2.14,21319,0.35,0.41,1.11,MONITOR,E: Influencer

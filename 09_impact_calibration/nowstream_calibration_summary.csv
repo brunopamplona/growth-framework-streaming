@@ -1,0 +1,7 @@
+metric,value
+predicted_volume_v1,398465.0
+actual_volume,364712.0
+gap_v1_pct,-0.0847
+predicted_volume_v2,445887.0
+gap_v2_pct,-0.1821
+drift_threshold,0.08

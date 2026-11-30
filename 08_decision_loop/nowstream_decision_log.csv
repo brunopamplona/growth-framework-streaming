@@ -1,0 +1,6 @@
+id,name,primary_metric_delta,p_value,gate1,gate2,gate3,decision,rationale,iteration_number
+EXP_01,Live content push D10 (At-Risk),-0.219,4.19e-11,True,True,True,SCALE,All 3 gates passed,0
+EXP_02,Onboarding sequence redesign,-0.09,0.11,False,False,True,ITERATE,Effect direction positive but p-value not reached — extend or retest,0
+EXP_03,Win-back campaign (Lost segment),-0.01,0.72,False,False,False,KILL,Guardrail compromised — kill regardless of primary metric,0
+EXP_04,Annual plan upsell (Champions),0.31,0.002,True,True,True,SCALE,All 3 gates passed,0
+EXP_05,Champions price +15% (iterate from Ch07),0.142,0.003,True,True,True,SCALE,All 3 gates passed,1
