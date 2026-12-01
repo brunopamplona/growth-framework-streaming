@@ -1,7 +1,8 @@
 metric,value
-predicted_volume_v1,398465.0
-actual_volume,364712.0
+predicted_volume_v1,398465
+actual_volume,364712
 gap_v1_pct,-0.0847
-predicted_volume_v2,445887.0
-gap_v2_pct,-0.1821
+auc_v1,0.841
+auc_v2,0.762
 drift_threshold,0.08
+note_v2,v2 threshold needs recalibration to 90d base rate
